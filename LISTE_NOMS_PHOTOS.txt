@@ -1,0 +1,55 @@
+📸 LISTE DES NOMS DE FICHIERS .JPG POUR CHAQUE PHOTO
+====================================================
+
+💍 MARIAGES
+-----------
+1. ceremonie-complete.jpg
+2. chambre-nuptiale.jpg
+3. decoration-florale.jpg
+4. ceremonie-religieuse.jpg
+5. reception-glamour.jpg
+6. table-d-honneur.jpg
+
+🏢 CORPORATE
+------------
+1. seminaire.jpg
+2. lancement-produit.jpg
+3. gala-entreprise.jpg
+4. team-building.jpg
+
+🌺 HENNÉ (ETHNIES)
+------------------
+1. wolof.jpg
+2. pulaar.jpg
+3. serere.jpg
+4. diola.jpg
+
+💐 FIANÇAILLES
+--------------
+1. fiancailles-classique.jpg
+2. fiancailles-romantique.jpg
+3. decor-floral.jpg
+4. fiancailles-glamour.jpg
+
+👶 BAPTÊMES
+-----------
+1. bapteme-garcon.jpg
+2. bapteme-fille.jpg
+3. theme-nounours.jpg
+4. candy-bar-bebe.jpg
+
+🎂 ANNIVERSAIRES
+----------------
+1. anniversaire-enfant.jpg
+2. sweet-16.jpg
+3. fete-adulte.jpg
+4. theme-glamour.jpg
+5. candy-bar.jpg
+
+💡 INSTRUCTIONS
+===============
+1. Renommez vos images avec ces noms EXACTS
+2. Utilisez uniquement des minuscules et des tirets
+3. Utilisez TOUJOURS l'extension .jpg (pas .jpeg ou autre)
+4. Ensuite, utilisez le bouton 📷 sur le site pour les charger
+

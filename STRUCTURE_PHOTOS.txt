@@ -1,0 +1,67 @@
+📁 STRUCTURE DES DOSSIERS POUR LES PHOTOS
+==========================================
+
+Pour organiser vos photos, créez cette structure de dossiers dans le même répertoire que votre fichier HTML :
+
+📂 photos/
+   📂 mariages/
+      📄 cérémonie-complète.jpg
+      📄 chambre-nuptiale.jpg
+      📄 décoration-florale.jpg
+      📄 cérémonie-religieuse.jpg
+      📄 réception-glamour.jpg
+      📄 table-d-honneur.jpg
+   
+   📂 baptemes/
+      📄 baptême-garçon.jpg
+      📄 baptême-fille.jpg
+      📄 thème-nounours.jpg
+      📄 candy-bar-bébé.jpg
+   
+   📂 anniversaires/
+      📄 anniversaire-enfant.jpg
+      📄 sweet-16.jpg
+      📄 fête-adulte.jpg
+      📄 thème-glamour.jpg
+      📄 candy-bar.jpg
+   
+   📂 corporate/
+      📄 séminaire.jpg
+      📄 lancement-produit.jpg
+      📄 gala-entreprise.jpg
+      📄 team-building.jpg
+   
+   📂 henne/
+      📄 wolof.jpg
+      📄 pulaar.jpg
+      📄 sérère.jpg
+      📄 diola.jpg
+   
+   📂 fiancailles/
+      📄 fiançailles-classique.jpg
+      📄 fiançailles-romantique.jpg
+      📄 décor-floral.jpg
+      📄 fiançailles-glamour.jpg
+
+
+📍 OÙ PLACER VOS FICHIERS ?
+===========================
+
+Option 1 : Utiliser le système d'upload du site
+   - Cliquez sur le bouton 📷 sur chaque carte photo
+   - Sélectionnez votre fichier .jpg depuis votre ordinateur
+   - Le site affichera automatiquement l'emplacement suggéré
+
+Option 2 : Utiliser directement les chemins dans le code HTML
+   - Placez vos photos dans les dossiers correspondants (photos/mariages/, etc.)
+   - Utilisez les chemins relatifs : src="photos/mariages/votre-photo.jpg"
+
+
+💡 CONSEILS
+===========
+
+1. Nommez vos fichiers en minuscules avec des tirets : ex: chambre-nuptiale.jpg
+2. Utilisez uniquement le format .jpg (pas .jpeg)
+3. Assurez-vous que les photos sont optimisées (taille raisonnable)
+4. Gardez la même structure de dossiers pour un fonctionnement optimal
+
